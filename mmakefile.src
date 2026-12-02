@@ -243,7 +243,7 @@ OPENMW_CMAKEOPTIONS := \
     -DOPENGL_INCLUDE_DIR=$(AROS_INCLUDES) \
     -DOPENGL_gl_LIBRARY=$(AROS_LIB)/libGL.a \
     -DRUN_RESULT_VAR=0 -DRUN_RESULT_VAR__TRYRUN_OUTPUT= \
-    -DCMAKE_CXX_STANDARD_LIBRARIES="-lpthread $(AROS_CONTRIB_LIB)/libiconv.a $(AROS_LIB)/libnet.a"
+    -DCMAKE_CXX_STANDARD_LIBRARIES="$(AROS_LIB)/libva.a $(AROS_LIB)/libsurfacetrack.a -lpthread $(AROS_CONTRIB_LIB)/libiconv.a $(AROS_LIB)/libnet.a"
 
 #  Install by hand: OpenMW's install() rules assume a Unix/Windows layout,
 #  while on AROS everything lives flat in the game drawer.
